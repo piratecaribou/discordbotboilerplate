@@ -1,0 +1,6 @@
+# Run setup file
+runSetup: false
+
+# If runSetup = true
+sqlSetup: true
+fileSetup: true
